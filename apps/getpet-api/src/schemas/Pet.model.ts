@@ -36,17 +36,7 @@ const PetSchema = new Schema(
 			required: true,
 		},
 
-		petSquare: {
-			type: Number,
-			required: true,
-		},
-
-		petBeds: {
-			type: Number,
-			required: true,
-		},
-
-		petRooms: {
+		petAge: {
 			type: Number,
 			required: true,
 		},
@@ -80,15 +70,10 @@ const PetSchema = new Schema(
 			type: String,
 		},
 
-		petBarter: {
-			type: Boolean,
-			default: false,
-		},
-
-		petRent: {
-			type: Boolean,
-			default: false,
-		},
+		// petRent: {
+		// 	type: Boolean,
+		// 	default: false,
+		// },
 
 		memberId: {
 			type: Schema.Types.ObjectId,
