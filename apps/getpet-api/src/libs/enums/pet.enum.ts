@@ -1,10 +1,10 @@
 import { registerEnumType } from '@nestjs/graphql';
 
 export enum PetType {
-	APARTMENT = 'APARTMENT',
-	VILLA = 'VILLA',
-	HOUSE = 'HOUSE',
+	DOG = 'DOG',
+	CAT = 'CAT',
 }
+
 registerEnumType(PetType, {
 	name: 'PetType',
 });
